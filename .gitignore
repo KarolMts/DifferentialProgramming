@@ -1,0 +1,23 @@
+
+# Python i uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# C
+build/
+*.o
+*.a
+*.so
+*.exe
+a.out
+
+# Lokalne ustawienia
+.env
+.env.*
+!.env.example
